@@ -41,6 +41,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
@@ -84,7 +85,7 @@ fun FormDialog(
                 if (onDelete != null) TextButton({ askDelete = true }) { Text("🗑 " + app.t("delete"), color = C.neg) }
                 Box(Modifier.weight(1f))
                 TextButton(onDismiss) { Text(app.t("cancel")) }
-                if (onSubmit != null) Button({ val e = onSubmit(); if (e == null) onDismiss() else err = e }, shape = RoundedCornerShape(12.dp)) { Text(submitLabel ?: app.t("save")) }
+                if (onSubmit != null) Button({ val e = onSubmit(); if (e == null) onDismiss() else err = e }, Modifier.testTag("dlg_submit"), shape = RoundedCornerShape(12.dp)) { Text(submitLabel ?: app.t("save")) }
             }
         }
     }

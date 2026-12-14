@@ -90,7 +90,8 @@ class ScreensTest {
             rule.onNodeWithText(t("pinNew")).performTextInput("2468")
             rule.onNodeWithText(t("pinRepeat")).performTextInput("2468")
             snap("pin-set")
-            rule.onAllNodesWithText(t("save")).onFirst().performClick(); rule.waitForIdle()
+            rule.onNodeWithTag("dlg_submit").performClick(); rule.waitForIdle(); Thread.sleep(300)
+            assertTrue(ctx.getSharedPreferences("budget", Context.MODE_PRIVATE).getString("pin", null) != null)
         }
         ActivityScenario.launch(MainActivity::class.java).use {
             snap("lock-screen")
