@@ -19,7 +19,7 @@ object I18n {
         "exportedTo" to "Αποθηκεύτηκε: {name}", "saveFailed" to "Η αποθήκευση απέτυχε.", "fileReadFailed" to "Δεν ήταν δυνατή η ανάγνωση του αρχείου.",
         "openDonate" to "Δωρεά", "noBrowser" to "Δεν βρέθηκε πρόγραμμα περιήγησης.",
         "pick" to "Επιλογή", "today" to "Σήμερα", "ok" to "OK", "clear" to "Καθαρισμός", "none" to "—", "yes" to "Ναι", "no" to "Όχι",
-        "menu" to "Μενού", "aboutApp" to "Σχετικά", "close" to "Κλείσιμο",
+        "menu" to "Μενού", "aboutApp" to "Σχετικά", "close" to "Κλείσιμο", "period" to "Περίοδος", "time" to "Ώρα",
     )
     private val extraEn = hashMapOf(
         "appSubLocal" to "50/30/20 rule · data only on this device",
@@ -38,7 +38,7 @@ object I18n {
         "exportedTo" to "Saved: {name}", "saveFailed" to "Saving failed.", "fileReadFailed" to "Could not read the file.",
         "openDonate" to "Donate", "noBrowser" to "No web browser found.",
         "pick" to "Select", "today" to "Today", "ok" to "OK", "clear" to "Clear", "none" to "—", "yes" to "Yes", "no" to "No",
-        "menu" to "Menu", "aboutApp" to "About", "close" to "Close",
+        "menu" to "Menu", "aboutApp" to "About", "close" to "Close", "period" to "Period", "time" to "Time",
     )
 
     fun has(key: String): Boolean = I18nData.el.containsKey(key) || extraEl.containsKey(key)
