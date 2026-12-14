@@ -47,7 +47,7 @@ jobs:
           ./gradlew --no-daemon :app:assembleDebug
           if [ "$HAS_SIGNING" = "1" ]; then ./gradlew --no-daemon :app:assembleRelease; fi
 
-      - name: Έλεγχος: χωρίς άδεια INTERNET
+      - name: "Έλεγχος - χωρίς άδεια INTERNET"
         run: |
           APK=$(ls app/build/outputs/apk/debug/*.apk | head -1)
           AAPT=$(ls $ANDROID_HOME/build-tools/*/aapt | sort | tail -1)
