@@ -1,0 +1,196 @@
+{
+  "app": "budget-503020",
+  "exported": "2026-12-14T12:00:00.000Z",
+  "data": {
+    "schema": 1,
+    "settings": {
+      "lang": "el",
+      "currency": "EUR",
+      "split": {
+        "needs": 50,
+        "wants": 30,
+        "save": 20
+      },
+      "fuelCat": null,
+      "pickSize": "md",
+      "importProfiles": {
+        "moves|ημ/νία|περιγραφή": {
+          "map": {
+            "date": 0,
+            "desc": 1
+          },
+          "opts": {
+            "mode": "signed",
+            "sign": "credit"
+          }
+        }
+      }
+    },
+    "categories": [
+      {
+        "id": "c1",
+        "key": "rent",
+        "group": "needs",
+        "name": "",
+        "planned": 500
+      },
+      {
+        "id": "c2",
+        "key": null,
+        "group": "wants",
+        "name": "Καφές «έξω»",
+        "planned": 42.5
+      }
+    ],
+    "incomeSources": [
+      {
+        "id": "s1",
+        "name": "Μισθός",
+        "amount": 1450.33,
+        "from": "2026-01-31",
+        "to": "",
+        "every": 1
+      },
+      {
+        "id": "s2",
+        "name": "Μεροκάματο",
+        "amount": 100,
+        "from": "2026-12-01",
+        "to": "",
+        "every": 0.25
+      }
+    ],
+    "recurringExpenses": [
+      {
+        "id": "r1",
+        "name": "Ενοίκιο",
+        "amount": 500,
+        "categoryId": "c1",
+        "every": 1,
+        "from": "2026-01-05",
+        "to": "",
+        "accountId": "a1",
+        "skipped": [
+          "2026-03-05"
+        ]
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t1",
+        "type": "expense",
+        "date": "2026-12-03",
+        "amount": 87.4,
+        "categoryId": "c2",
+        "note": "Με \"εισαγωγικά\" & σύμβολα <>\n2η γραμμή",
+        "recurId": "r1",
+        "recurOcc": "2026-12-05"
+      }
+    ],
+    "accounts": [
+      {
+        "id": "a1",
+        "name": "Alpha",
+        "kind": "bank",
+        "opening": 1234.56,
+        "openingDate": "2026-01-01",
+        "limit": null,
+        "color": "green"
+      },
+      {
+        "id": "a2",
+        "name": "Visa",
+        "kind": "card",
+        "opening": -200,
+        "openingDate": "2026-01-01",
+        "limit": 1000,
+        "color": ""
+      }
+    ],
+    "moves": [
+      {
+        "id": "m1",
+        "accountId": "a1",
+        "date": "2026-12-02",
+        "desc": "ΔΕΗ",
+        "credit": 0,
+        "debit": 63.21,
+        "categoryId": "c1",
+        "transferId": null,
+        "created": 1733000000123
+      }
+    ],
+    "cars": [
+      {
+        "id": "car1",
+        "name": "TALENTO",
+        "startOdo": 1000,
+        "color": "red"
+      }
+    ],
+    "fuel": [
+      {
+        "id": "f1",
+        "carId": "car1",
+        "datetime": "2026-12-01T10:30",
+        "odo": 1500,
+        "liters": 50,
+        "price": 1.789,
+        "cost": 89.45,
+        "note": "",
+        "categoryId": null
+      }
+    ],
+    "goals": [
+      {
+        "id": "g1",
+        "name": "Ταμείο",
+        "type": "emergency",
+        "target": 3000,
+        "saved": 250.5,
+        "deadline": "2027-06",
+        "history": [
+          {
+            "date": "2026-12-01",
+            "amount": 250.5
+          }
+        ]
+      }
+    ],
+    "accountTypes": [
+      {
+        "id": "bank",
+        "name": "",
+        "icon": "🏦",
+        "behavior": "balance",
+        "builtin": true
+      },
+      {
+        "id": "card",
+        "name": "",
+        "icon": "💳",
+        "behavior": "debt",
+        "builtin": true
+      },
+      {
+        "id": "tx1",
+        "name": "Χρεωστική κάρτα",
+        "icon": "💳",
+        "behavior": "balance",
+        "builtin": false
+      }
+    ],
+    "futureField": {
+      "nested": [
+        1,
+        2.5,
+        -0.001,
+        1e-7,
+        12345678901234
+      ],
+      "flag": true,
+      "empty": {},
+      "list": []
+    }
+  }
+}
