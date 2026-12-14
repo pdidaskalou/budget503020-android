@@ -38,7 +38,7 @@ fun Donut(parts: List<DonutPart>, centerTop: String, centerBottom: String) {
     val total = parts.sumOf { max(0.0, it.value) }
     Canvas(Modifier.fillMaxWidth().aspectRatio(1.35f)) {
         val w = size.width; val h = size.height
-        val r = minOf(w * 0.27f, h * 0.36f)
+        val r = minOf(w * 0.22f, h * 0.34f)
         val c = Offset(w / 2, h / 2)
         val sw = r * 0.38f
         var a0 = -90f
@@ -56,9 +56,16 @@ fun Donut(parts: List<DonutPart>, centerTop: String, centerBottom: String) {
             drawContext.canvas.nativeCanvas.drawText(p.inner, (c.x + r * cos(mid)).toFloat(), (c.y + r * sin(mid) + paint.textSize / 3).toFloat(), paint)
             // ποσό περιμετρικά
             val ro = r + sw / 2 + 10.dp.toPx()
-            val ox = (c.x + ro * cos(mid)).toFloat(); val oy = (c.y + ro * sin(mid)).toFloat()
+            var ox = (c.x + ro * cos(mid)).toFloat(); val oy = (c.y + ro * sin(mid)).toFloat()
             paint.textAlign = if (cos(mid) > 0.25) android.graphics.Paint.Align.LEFT else if (cos(mid) < -0.25) android.graphics.Paint.Align.RIGHT else android.graphics.Paint.Align.CENTER
             paint.color = android.graphics.Color.parseColor("#1E2440"); paint.textSize = 12.sp.toPx(); paint.isFakeBoldText = true
+            // να μη βγαίνει το κείμενο έξω από την κάρτα
+            val tw = maxOf(paint.measureText(p.outer), paint.measureText(p.outerSub) * 10f / 12f) + 2.dp.toPx()
+            ox = when (paint.textAlign) {
+                android.graphics.Paint.Align.LEFT -> minOf(ox, w - tw)
+                android.graphics.Paint.Align.RIGHT -> maxOf(ox, tw)
+                else -> ox.coerceIn(tw / 2, w - tw / 2)
+            }
             val dy = if (sin(mid) > 0.3) paint.textSize else if (sin(mid) < -0.3) -paint.textSize * 0.6f else 0f
             drawContext.canvas.nativeCanvas.drawText(p.outer, ox, oy + dy, paint)
             paint.isFakeBoldText = false; paint.textSize = 10.sp.toPx(); paint.color = android.graphics.Color.parseColor("#5C6482")

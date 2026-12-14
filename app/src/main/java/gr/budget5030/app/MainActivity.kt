@@ -180,7 +180,7 @@ fun Main(app: AppState, act: MainActivity) {
                 val items = listOf("dashboard" to "📊", "entries" to "🧾", "accounts" to "🏦", "cars" to "⛽")
                 items.forEach { (k, ic) ->
                     NavigationBarItem(selected = app.view == k, onClick = { app.view = k }, modifier = Modifier.testTag("nav_$k"), icon = { Text(ic, fontSize = 20.sp) },
-                        label = { Text(app.t("nav_$k"), fontSize = 10.sp, maxLines = 1, softWrap = false) },
+                        label = { val l = app.t("nav_$k"); Text(l, fontSize = if (l.length > 11) 9.sp else 10.sp, maxLines = 1, softWrap = false, letterSpacing = if (l.length > 11) (-0.3).sp else 0.sp) },
                         colors = NavigationBarItemDefaults.colors(indicatorColor = C.lavSoft, selectedTextColor = C.navy))
                 }
                 NavigationBarItem(selected = app.view !in items.map { it.first }, onClick = { moreOpen = true }, modifier = Modifier.testTag("nav_more"), icon = { Text("☰", fontSize = 20.sp) },

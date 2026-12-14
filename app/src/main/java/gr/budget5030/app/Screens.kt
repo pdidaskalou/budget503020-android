@@ -330,14 +330,14 @@ fun YearScreen(app: AppState) {
     }
     CardBox {
         CardTitle(app.t("yearTotal") + " $y (" + f.curSymbol() + ")")
-        TableRow(listOf(app.t("month"), app.t("income"), app.t("b_needs"), app.t("b_wants"), app.t("b_save"), app.t("unallocated")), header = true, firstWeight = 1.2f)
+        TableRow(listOf(app.t("month"), app.t("income"), app.t("b_needs"), app.t("b_wants"), app.t("b_save"), app.t("unallocated")), header = true, firstWeight = 0.8f, size = 10.5f)
         sums.forEachIndexed { i, s ->
             TableRow(listOf(app.monthName(i + 1, true), f.amt2(s.income), f.amt2(s.byBucket["needs"]!!), f.amt2(s.byBucket["wants"]!!), f.amt2(s.byBucket["save"]!!), f.amt2(s.left)),
-                colors = listOf(null, null, null, null, null, if (s.left < 0) C.neg else null), firstWeight = 1.2f,
+                colors = listOf(null, null, null, null, null, if (s.left < 0) C.neg else null), firstWeight = 0.8f, size = 10.5f,
                 onClick = { app.month = months[i]; app.periodYear = false; app.view = "dashboard" })
         }
         Divider()
-        TableRow(listOf(app.t("total"), f.amt2(inc), f.amt2(needs), f.amt2(wants), f.amt2(save), f.amt2(left)), bold = true, firstWeight = 1.2f)
+        TableRow(listOf(app.t("total"), f.amt2(inc), f.amt2(needs), f.amt2(wants), f.amt2(save), f.amt2(left)), bold = true, firstWeight = 0.8f, size = 10.5f)
     }
     CardBox {
         CardTitle(app.t("rule") + " " + BUCKETS.joinToString("/") { f.nf(b.splitOf(it), 0) } + " · $y")

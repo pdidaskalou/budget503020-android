@@ -203,7 +203,7 @@ fun HSpace(w: Int) = Spacer(Modifier.width(w.dp))
 
 /** Πίνακας με στήλες ίσου πλάτους (πρώτη στήλη φαρδύτερη). */
 @Composable
-fun TableRow(cells: List<String>, bold: Boolean = false, header: Boolean = false, colors: List<Color?> = emptyList(), first: (@Composable RowScope.() -> Unit)? = null, onClick: (() -> Unit)? = null, firstWeight: Float = 1.6f) {
+fun TableRow(cells: List<String>, bold: Boolean = false, header: Boolean = false, colors: List<Color?> = emptyList(), first: (@Composable RowScope.() -> Unit)? = null, onClick: (() -> Unit)? = null, firstWeight: Float = 1.6f, size: Float = 12f) {
     Row(
         Modifier.fillMaxWidth().let { if (header) it.clip(RoundedCornerShape(8.dp)).background(C.navy) else it }
             .let { if (onClick != null) it.clickable(onClick = onClick) else it }.padding(vertical = 6.dp, horizontal = 4.dp),
@@ -213,7 +213,7 @@ fun TableRow(cells: List<String>, bold: Boolean = false, header: Boolean = false
         cells.forEachIndexed { i, c ->
             if (first != null || i > 0 || true) {
                 val w = if (first == null && i == 0) firstWeight else 1f
-                Text(c, Modifier.weight(w), fontSize = if (header) 11.sp else 12.sp, fontWeight = if (bold || header) FontWeight.Bold else FontWeight.Normal,
+                Text(c, Modifier.weight(w), fontSize = if (header) (size - 1).sp else size.sp, fontWeight = if (bold || header) FontWeight.Bold else FontWeight.Normal,
                     color = if (header) Color.White else (colors.getOrNull(i) ?: C.ink), textAlign = if (first == null && i == 0) TextAlign.Start else TextAlign.End, maxLines = 2)
             }
         }
