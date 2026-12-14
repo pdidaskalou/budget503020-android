@@ -45,6 +45,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
@@ -178,11 +179,11 @@ fun Main(app: AppState, act: MainActivity) {
             NavigationBar(containerColor = Color.White) {
                 val items = listOf("dashboard" to "📊", "entries" to "🧾", "accounts" to "🏦", "cars" to "⛽")
                 items.forEach { (k, ic) ->
-                    NavigationBarItem(selected = app.view == k, onClick = { app.view = k }, icon = { Text(ic, fontSize = 20.sp) },
+                    NavigationBarItem(selected = app.view == k, onClick = { app.view = k }, modifier = Modifier.testTag("nav_$k"), icon = { Text(ic, fontSize = 20.sp) },
                         label = { Text(app.t("nav_$k"), fontSize = 11.sp, maxLines = 1) },
                         colors = NavigationBarItemDefaults.colors(indicatorColor = C.lavSoft, selectedTextColor = C.navy))
                 }
-                NavigationBarItem(selected = app.view !in items.map { it.first }, onClick = { moreOpen = true }, icon = { Text("☰", fontSize = 20.sp) },
+                NavigationBarItem(selected = app.view !in items.map { it.first }, onClick = { moreOpen = true }, modifier = Modifier.testTag("nav_more"), icon = { Text("☰", fontSize = 20.sp) },
                     label = { Text(app.t("nav_more"), fontSize = 11.sp, maxLines = 1) }, colors = NavigationBarItemDefaults.colors(indicatorColor = C.lavSoft))
             }
         },
@@ -195,10 +196,10 @@ fun Main(app: AppState, act: MainActivity) {
                 "goals" -> ({ app.open { GoalForm(app, null) } })
                 else -> null
             }
-            if (action != null) FloatingActionButton(onClick = action, containerColor = C.navy, contentColor = Color.White, shape = RoundedCornerShape(18.dp)) { Text("+", fontSize = 28.sp) }
+            if (action != null) FloatingActionButton(onClick = action, modifier = Modifier.testTag("fab"), containerColor = C.navy, contentColor = Color.White, shape = RoundedCornerShape(18.dp)) { Text("+", fontSize = 28.sp) }
         },
     ) { pad ->
-        Column(Modifier.fillMaxSize().padding(pad).verticalScroll(scroll).padding(horizontal = 12.dp).padding(bottom = 90.dp)) {
+        Column(Modifier.fillMaxSize().padding(pad).testTag("content").verticalScroll(scroll).padding(horizontal = 12.dp).padding(bottom = 90.dp)) {
             when (app.view) {
                 "dashboard" -> DashboardScreen(app)
                 "entries" -> EntriesScreen(app, { exportX("entries") }, { importX("entries") })
@@ -226,7 +227,7 @@ fun MoreMenu(app: AppState, onClose: () -> Unit) {
     Dialog(onDismissRequest = onClose) {
         Column(Modifier.widthIn(max = 420.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Color.White).padding(10.dp)) {
             listOf("year" to "📅", "goals" to "🎯", "settings" to "⚙️", "help" to "❓", "donate" to "💙").forEach { (k, ic) ->
-                Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).clickable { app.view = k; onClose() }.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                Row(Modifier.fillMaxWidth().testTag("more_$k").clip(RoundedCornerShape(14.dp)).clickable { app.view = k; onClose() }.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
                     Text(ic, fontSize = 20.sp); HSpace(12)
                     Text(if (k == "donate") app.t("donateTitle") else app.t("nav_$k"), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
                 }

@@ -1,0 +1,2014 @@
+{
+  "app": "budget-503020",
+  "exported": "2026-12-14T10:00:00Z",
+  "data": {
+    "schema": 1,
+    "settings": {
+      "lang": "el",
+      "currency": "EUR",
+      "split": {
+        "needs": 50,
+        "wants": 30,
+        "save": 20
+      },
+      "fuelCat": null,
+      "pickSize": "md"
+    },
+    "categories": [
+      {
+        "id": "c_rent",
+        "key": "rent",
+        "group": "needs",
+        "name": "",
+        "planned": 500
+      },
+      {
+        "id": "c_utilities",
+        "key": "utilities",
+        "group": "needs",
+        "name": "",
+        "planned": 150
+      },
+      {
+        "id": "c_groceries",
+        "key": "groceries",
+        "group": "needs",
+        "name": "",
+        "planned": 400
+      },
+      {
+        "id": "c_clothing",
+        "key": "clothing",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_commute",
+        "key": "commute",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_kids",
+        "key": "kids",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_home",
+        "key": "home",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_bills",
+        "key": "bills",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_transport",
+        "key": "transport",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_health",
+        "key": "health",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_taxes",
+        "key": "taxes",
+        "group": "needs",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_travel",
+        "key": "travel",
+        "group": "wants",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_luxclothing",
+        "key": "luxclothing",
+        "group": "wants",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_fun",
+        "key": "fun",
+        "group": "wants",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_eatout",
+        "key": "eatout",
+        "group": "wants",
+        "name": "",
+        "planned": 120
+      },
+      {
+        "id": "c_luxcars",
+        "key": "luxcars",
+        "group": "wants",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_subs",
+        "key": "subs",
+        "group": "wants",
+        "name": "",
+        "planned": 30
+      },
+      {
+        "id": "c_savings",
+        "key": "savings",
+        "group": "savings",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_emergency",
+        "key": "emergency",
+        "group": "savings",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_invest",
+        "key": "invest",
+        "group": "invest",
+        "name": "",
+        "planned": 0
+      },
+      {
+        "id": "c_debt",
+        "key": "debt",
+        "group": "debt",
+        "name": "",
+        "planned": 0
+      }
+    ],
+    "incomeSources": [
+      {
+        "id": "s1",
+        "name": "Μισθός",
+        "amount": 1800,
+        "from": "2026-01-31",
+        "to": "",
+        "every": 1
+      },
+      {
+        "id": "s2",
+        "name": "Ενοίκιο αποθήκης",
+        "amount": 50,
+        "from": "2026-12-01",
+        "to": "",
+        "every": 0.25
+      }
+    ],
+    "recurringExpenses": [
+      {
+        "id": "r1",
+        "name": "Ενοίκιο",
+        "amount": 500,
+        "categoryId": "c_rent",
+        "every": 1,
+        "from": "2026-01-05",
+        "to": "",
+        "accountId": "a1",
+        "skipped": []
+      },
+      {
+        "id": "r2",
+        "name": "Netflix",
+        "amount": 13.99,
+        "categoryId": "c_subs",
+        "every": 1,
+        "from": "2026-01-15",
+        "to": "",
+        "accountId": "a2",
+        "skipped": []
+      }
+    ],
+    "transactions": [
+      {
+        "id": "t1",
+        "type": "expense",
+        "date": "2026-01-08",
+        "amount": 61.48,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t2",
+        "type": "expense",
+        "date": "2026-01-05",
+        "amount": 45.9,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t3",
+        "type": "expense",
+        "date": "2026-01-20",
+        "amount": 53.18,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t4",
+        "type": "expense",
+        "date": "2026-01-19",
+        "amount": 24.59,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t5",
+        "type": "expense",
+        "date": "2026-01-01",
+        "amount": 83.62,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t6",
+        "type": "expense",
+        "date": "2026-01-16",
+        "amount": 38.15,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t7",
+        "type": "expense",
+        "date": "2026-01-08",
+        "amount": 20.75,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t8",
+        "type": "expense",
+        "date": "2026-01-23",
+        "amount": 29.11,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t9",
+        "type": "expense",
+        "date": "2026-01-27",
+        "amount": 31.49,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t10",
+        "type": "expense",
+        "date": "2026-01-13",
+        "amount": 29.17,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t11",
+        "type": "expense",
+        "date": "2026-01-05",
+        "amount": 16.96,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t12",
+        "type": "expense",
+        "date": "2026-01-05",
+        "amount": 53.4,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t13",
+        "type": "expense",
+        "date": "2026-01-17",
+        "amount": 29.5,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t14",
+        "type": "expense",
+        "date": "2026-01-01",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t15",
+        "type": "expense",
+        "date": "2026-01-03",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t16",
+        "type": "expense",
+        "date": "2026-01-19",
+        "amount": 43.42,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t17",
+        "type": "expense",
+        "date": "2026-01-25",
+        "amount": 42.48,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t18",
+        "type": "expense",
+        "date": "2026-02-28",
+        "amount": 38.86,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t19",
+        "type": "expense",
+        "date": "2026-02-20",
+        "amount": 70.32,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t20",
+        "type": "expense",
+        "date": "2026-02-13",
+        "amount": 69.99,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t21",
+        "type": "expense",
+        "date": "2026-02-14",
+        "amount": 47.65,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t22",
+        "type": "expense",
+        "date": "2026-02-26",
+        "amount": 60.38,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t23",
+        "type": "expense",
+        "date": "2026-02-05",
+        "amount": 81.52,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t24",
+        "type": "expense",
+        "date": "2026-02-04",
+        "amount": 16.08,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t25",
+        "type": "expense",
+        "date": "2026-02-16",
+        "amount": 21.51,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t26",
+        "type": "expense",
+        "date": "2026-02-22",
+        "amount": 28.08,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t27",
+        "type": "expense",
+        "date": "2026-02-21",
+        "amount": 35.66,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t28",
+        "type": "expense",
+        "date": "2026-02-14",
+        "amount": 25.22,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t29",
+        "type": "expense",
+        "date": "2026-02-13",
+        "amount": 38.7,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t30",
+        "type": "expense",
+        "date": "2026-02-18",
+        "amount": 39.25,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t31",
+        "type": "expense",
+        "date": "2026-02-19",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t32",
+        "type": "expense",
+        "date": "2026-02-11",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t33",
+        "type": "expense",
+        "date": "2026-02-01",
+        "amount": 108.51,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t34",
+        "type": "expense",
+        "date": "2026-02-20",
+        "amount": 93.7,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t35",
+        "type": "expense",
+        "date": "2026-03-06",
+        "amount": 68.9,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t36",
+        "type": "expense",
+        "date": "2026-03-11",
+        "amount": 87.52,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t37",
+        "type": "expense",
+        "date": "2026-03-19",
+        "amount": 59.84,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t38",
+        "type": "expense",
+        "date": "2026-03-23",
+        "amount": 65.89,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t39",
+        "type": "expense",
+        "date": "2026-03-21",
+        "amount": 78.21,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t40",
+        "type": "expense",
+        "date": "2026-03-19",
+        "amount": 38.7,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t41",
+        "type": "expense",
+        "date": "2026-03-04",
+        "amount": 16.9,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t42",
+        "type": "expense",
+        "date": "2026-03-28",
+        "amount": 34.16,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t43",
+        "type": "expense",
+        "date": "2026-03-16",
+        "amount": 17.66,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t44",
+        "type": "expense",
+        "date": "2026-03-26",
+        "amount": 12.0,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t45",
+        "type": "expense",
+        "date": "2026-03-05",
+        "amount": 10.6,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t46",
+        "type": "expense",
+        "date": "2026-03-14",
+        "amount": 48.44,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t47",
+        "type": "expense",
+        "date": "2026-03-28",
+        "amount": 15.95,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t48",
+        "type": "expense",
+        "date": "2026-03-20",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t49",
+        "type": "expense",
+        "date": "2026-03-02",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t50",
+        "type": "expense",
+        "date": "2026-03-19",
+        "amount": 66.48,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t51",
+        "type": "expense",
+        "date": "2026-03-09",
+        "amount": 80.43,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t52",
+        "type": "expense",
+        "date": "2026-04-02",
+        "amount": 41.68,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t53",
+        "type": "expense",
+        "date": "2026-04-03",
+        "amount": 27.57,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t54",
+        "type": "expense",
+        "date": "2026-04-18",
+        "amount": 22.2,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t55",
+        "type": "expense",
+        "date": "2026-04-07",
+        "amount": 88.0,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t56",
+        "type": "expense",
+        "date": "2026-04-10",
+        "amount": 62.73,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t57",
+        "type": "expense",
+        "date": "2026-04-05",
+        "amount": 68.28,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t58",
+        "type": "expense",
+        "date": "2026-04-28",
+        "amount": 25.19,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t59",
+        "type": "expense",
+        "date": "2026-04-12",
+        "amount": 43.76,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t60",
+        "type": "expense",
+        "date": "2026-04-28",
+        "amount": 26.33,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t61",
+        "type": "expense",
+        "date": "2026-04-15",
+        "amount": 36.1,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t62",
+        "type": "expense",
+        "date": "2026-04-13",
+        "amount": 29.32,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t63",
+        "type": "expense",
+        "date": "2026-04-20",
+        "amount": 44.05,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t64",
+        "type": "expense",
+        "date": "2026-04-04",
+        "amount": 41.01,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t65",
+        "type": "expense",
+        "date": "2026-04-26",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t66",
+        "type": "expense",
+        "date": "2026-04-14",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t67",
+        "type": "expense",
+        "date": "2026-04-23",
+        "amount": 59.01,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t68",
+        "type": "expense",
+        "date": "2026-04-10",
+        "amount": 75.0,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t69",
+        "type": "expense",
+        "date": "2026-05-09",
+        "amount": 56.48,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t70",
+        "type": "expense",
+        "date": "2026-05-18",
+        "amount": 43.72,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t71",
+        "type": "expense",
+        "date": "2026-05-26",
+        "amount": 49.06,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t72",
+        "type": "expense",
+        "date": "2026-05-19",
+        "amount": 42.04,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t73",
+        "type": "expense",
+        "date": "2026-05-13",
+        "amount": 63.11,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t74",
+        "type": "expense",
+        "date": "2026-05-21",
+        "amount": 29.33,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t75",
+        "type": "expense",
+        "date": "2026-05-21",
+        "amount": 33.82,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t76",
+        "type": "expense",
+        "date": "2026-05-15",
+        "amount": 25.59,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t77",
+        "type": "expense",
+        "date": "2026-05-12",
+        "amount": 33.27,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t78",
+        "type": "expense",
+        "date": "2026-05-09",
+        "amount": 32.14,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t79",
+        "type": "expense",
+        "date": "2026-05-01",
+        "amount": 27.68,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t80",
+        "type": "expense",
+        "date": "2026-05-22",
+        "amount": 11.06,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t81",
+        "type": "expense",
+        "date": "2026-05-12",
+        "amount": 22.56,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t82",
+        "type": "expense",
+        "date": "2026-05-15",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t83",
+        "type": "expense",
+        "date": "2026-05-20",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t84",
+        "type": "expense",
+        "date": "2026-05-12",
+        "amount": 54.82,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t85",
+        "type": "expense",
+        "date": "2026-05-25",
+        "amount": 69.53,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t86",
+        "type": "expense",
+        "date": "2026-06-20",
+        "amount": 38.49,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t87",
+        "type": "expense",
+        "date": "2026-06-26",
+        "amount": 46.4,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t88",
+        "type": "expense",
+        "date": "2026-06-25",
+        "amount": 76.91,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t89",
+        "type": "expense",
+        "date": "2026-06-19",
+        "amount": 67.86,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t90",
+        "type": "expense",
+        "date": "2026-06-05",
+        "amount": 41.7,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t91",
+        "type": "expense",
+        "date": "2026-06-08",
+        "amount": 65.76,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t92",
+        "type": "expense",
+        "date": "2026-06-09",
+        "amount": 22.16,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t93",
+        "type": "expense",
+        "date": "2026-06-06",
+        "amount": 35.34,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t94",
+        "type": "expense",
+        "date": "2026-06-21",
+        "amount": 35.94,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t95",
+        "type": "expense",
+        "date": "2026-06-04",
+        "amount": 28.02,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t96",
+        "type": "expense",
+        "date": "2026-06-11",
+        "amount": 30.25,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t97",
+        "type": "expense",
+        "date": "2026-06-08",
+        "amount": 31.92,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t98",
+        "type": "expense",
+        "date": "2026-06-28",
+        "amount": 58.03,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t99",
+        "type": "expense",
+        "date": "2026-06-03",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t100",
+        "type": "expense",
+        "date": "2026-06-21",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t101",
+        "type": "expense",
+        "date": "2026-06-19",
+        "amount": 76.09,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t102",
+        "type": "expense",
+        "date": "2026-06-08",
+        "amount": 102.96,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t103",
+        "type": "expense",
+        "date": "2026-07-02",
+        "amount": 57.07,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t104",
+        "type": "expense",
+        "date": "2026-07-07",
+        "amount": 42.06,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t105",
+        "type": "expense",
+        "date": "2026-07-27",
+        "amount": 78.69,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t106",
+        "type": "expense",
+        "date": "2026-07-06",
+        "amount": 80.46,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t107",
+        "type": "expense",
+        "date": "2026-07-11",
+        "amount": 76.51,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t108",
+        "type": "expense",
+        "date": "2026-07-21",
+        "amount": 25.99,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t109",
+        "type": "expense",
+        "date": "2026-07-20",
+        "amount": 25.36,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t110",
+        "type": "expense",
+        "date": "2026-07-05",
+        "amount": 27.64,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t111",
+        "type": "expense",
+        "date": "2026-07-17",
+        "amount": 38.82,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t112",
+        "type": "expense",
+        "date": "2026-07-09",
+        "amount": 23.94,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t113",
+        "type": "expense",
+        "date": "2026-07-21",
+        "amount": 22.51,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t114",
+        "type": "expense",
+        "date": "2026-07-14",
+        "amount": 38.42,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t115",
+        "type": "expense",
+        "date": "2026-07-02",
+        "amount": 56.03,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t116",
+        "type": "expense",
+        "date": "2026-07-05",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t117",
+        "type": "expense",
+        "date": "2026-07-16",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t118",
+        "type": "expense",
+        "date": "2026-07-20",
+        "amount": 118.95,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t119",
+        "type": "expense",
+        "date": "2026-07-14",
+        "amount": 84.71,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t120",
+        "type": "expense",
+        "date": "2026-08-23",
+        "amount": 35.55,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t121",
+        "type": "expense",
+        "date": "2026-08-24",
+        "amount": 51.97,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t122",
+        "type": "expense",
+        "date": "2026-08-25",
+        "amount": 66.41,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t123",
+        "type": "expense",
+        "date": "2026-08-17",
+        "amount": 87.44,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t124",
+        "type": "expense",
+        "date": "2026-08-18",
+        "amount": 43.87,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t125",
+        "type": "expense",
+        "date": "2026-08-08",
+        "amount": 80.31,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t126",
+        "type": "expense",
+        "date": "2026-08-28",
+        "amount": 32.66,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t127",
+        "type": "expense",
+        "date": "2026-08-10",
+        "amount": 18.6,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t128",
+        "type": "expense",
+        "date": "2026-08-08",
+        "amount": 16.35,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t129",
+        "type": "expense",
+        "date": "2026-08-26",
+        "amount": 30.81,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t130",
+        "type": "expense",
+        "date": "2026-08-07",
+        "amount": 36.9,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t131",
+        "type": "expense",
+        "date": "2026-08-14",
+        "amount": 38.85,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t132",
+        "type": "expense",
+        "date": "2026-08-01",
+        "amount": 34.05,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t133",
+        "type": "expense",
+        "date": "2026-08-04",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t134",
+        "type": "expense",
+        "date": "2026-08-10",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t135",
+        "type": "expense",
+        "date": "2026-08-01",
+        "amount": 82.0,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t136",
+        "type": "expense",
+        "date": "2026-08-14",
+        "amount": 44.26,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t137",
+        "type": "expense",
+        "date": "2026-09-20",
+        "amount": 27.95,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t138",
+        "type": "expense",
+        "date": "2026-09-05",
+        "amount": 37.67,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t139",
+        "type": "expense",
+        "date": "2026-09-28",
+        "amount": 57.87,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t140",
+        "type": "expense",
+        "date": "2026-09-26",
+        "amount": 74.76,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t141",
+        "type": "expense",
+        "date": "2026-09-12",
+        "amount": 35.46,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t142",
+        "type": "expense",
+        "date": "2026-09-04",
+        "amount": 57.42,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t143",
+        "type": "expense",
+        "date": "2026-09-27",
+        "amount": 18.58,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t144",
+        "type": "expense",
+        "date": "2026-09-08",
+        "amount": 38.75,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t145",
+        "type": "expense",
+        "date": "2026-09-26",
+        "amount": 18.85,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t146",
+        "type": "expense",
+        "date": "2026-09-01",
+        "amount": 24.63,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t147",
+        "type": "expense",
+        "date": "2026-09-19",
+        "amount": 35.88,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t148",
+        "type": "expense",
+        "date": "2026-09-02",
+        "amount": 47.82,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t149",
+        "type": "expense",
+        "date": "2026-09-08",
+        "amount": 23.43,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t150",
+        "type": "expense",
+        "date": "2026-09-17",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t151",
+        "type": "expense",
+        "date": "2026-09-02",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t152",
+        "type": "expense",
+        "date": "2026-09-25",
+        "amount": 105.56,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t153",
+        "type": "expense",
+        "date": "2026-09-28",
+        "amount": 44.39,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t154",
+        "type": "expense",
+        "date": "2026-10-05",
+        "amount": 23.23,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t155",
+        "type": "expense",
+        "date": "2026-10-02",
+        "amount": 24.79,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t156",
+        "type": "expense",
+        "date": "2026-10-02",
+        "amount": 79.81,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t157",
+        "type": "expense",
+        "date": "2026-10-03",
+        "amount": 56.08,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t158",
+        "type": "expense",
+        "date": "2026-10-16",
+        "amount": 42.11,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t159",
+        "type": "expense",
+        "date": "2026-10-11",
+        "amount": 25.02,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t160",
+        "type": "expense",
+        "date": "2026-10-13",
+        "amount": 34.41,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t161",
+        "type": "expense",
+        "date": "2026-10-19",
+        "amount": 24.12,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t162",
+        "type": "expense",
+        "date": "2026-10-09",
+        "amount": 20.73,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t163",
+        "type": "expense",
+        "date": "2026-10-11",
+        "amount": 22.86,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t164",
+        "type": "expense",
+        "date": "2026-10-05",
+        "amount": 26.67,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t165",
+        "type": "expense",
+        "date": "2026-10-23",
+        "amount": 46.15,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t166",
+        "type": "expense",
+        "date": "2026-10-26",
+        "amount": 14.0,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t167",
+        "type": "expense",
+        "date": "2026-10-06",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t168",
+        "type": "expense",
+        "date": "2026-10-15",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t169",
+        "type": "expense",
+        "date": "2026-10-26",
+        "amount": 83.31,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t170",
+        "type": "expense",
+        "date": "2026-10-21",
+        "amount": 104.09,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t171",
+        "type": "expense",
+        "date": "2026-11-20",
+        "amount": 82.06,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t172",
+        "type": "expense",
+        "date": "2026-11-02",
+        "amount": 46.07,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t173",
+        "type": "expense",
+        "date": "2026-11-16",
+        "amount": 73.2,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t174",
+        "type": "expense",
+        "date": "2026-11-11",
+        "amount": 49.44,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t175",
+        "type": "expense",
+        "date": "2026-11-23",
+        "amount": 49.28,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t176",
+        "type": "expense",
+        "date": "2026-11-01",
+        "amount": 37.16,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t177",
+        "type": "expense",
+        "date": "2026-11-18",
+        "amount": 23.1,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t178",
+        "type": "expense",
+        "date": "2026-11-19",
+        "amount": 17.15,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t179",
+        "type": "expense",
+        "date": "2026-11-14",
+        "amount": 21.73,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t180",
+        "type": "expense",
+        "date": "2026-11-05",
+        "amount": 36.39,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t181",
+        "type": "expense",
+        "date": "2026-11-11",
+        "amount": 21.23,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t182",
+        "type": "expense",
+        "date": "2026-11-18",
+        "amount": 49.55,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t183",
+        "type": "expense",
+        "date": "2026-11-09",
+        "amount": 16.07,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t184",
+        "type": "expense",
+        "date": "2026-11-23",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t185",
+        "type": "expense",
+        "date": "2026-11-27",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t186",
+        "type": "expense",
+        "date": "2026-11-28",
+        "amount": 110.99,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t187",
+        "type": "expense",
+        "date": "2026-11-26",
+        "amount": 70.11,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t188",
+        "type": "expense",
+        "date": "2026-12-04",
+        "amount": 71.36,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t189",
+        "type": "expense",
+        "date": "2026-12-19",
+        "amount": 57.24,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t190",
+        "type": "expense",
+        "date": "2026-12-26",
+        "amount": 61.14,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t191",
+        "type": "expense",
+        "date": "2026-12-01",
+        "amount": 53.15,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t192",
+        "type": "expense",
+        "date": "2026-12-08",
+        "amount": 74.2,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t193",
+        "type": "expense",
+        "date": "2026-12-02",
+        "amount": 56.9,
+        "categoryId": "c_groceries",
+        "note": ""
+      },
+      {
+        "id": "t194",
+        "type": "expense",
+        "date": "2026-12-19",
+        "amount": 17.98,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t195",
+        "type": "expense",
+        "date": "2026-12-13",
+        "amount": 20.37,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t196",
+        "type": "expense",
+        "date": "2026-12-01",
+        "amount": 25.24,
+        "categoryId": "c_eatout",
+        "note": ""
+      },
+      {
+        "id": "t197",
+        "type": "expense",
+        "date": "2026-12-28",
+        "amount": 13.64,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t198",
+        "type": "expense",
+        "date": "2026-12-28",
+        "amount": 13.45,
+        "categoryId": "c_commute",
+        "note": ""
+      },
+      {
+        "id": "t199",
+        "type": "expense",
+        "date": "2026-12-16",
+        "amount": 51.81,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t200",
+        "type": "expense",
+        "date": "2026-12-10",
+        "amount": 38.95,
+        "categoryId": "c_fun",
+        "note": ""
+      },
+      {
+        "id": "t201",
+        "type": "expense",
+        "date": "2026-12-26",
+        "amount": 100.0,
+        "categoryId": "c_savings",
+        "note": ""
+      },
+      {
+        "id": "t202",
+        "type": "expense",
+        "date": "2026-12-25",
+        "amount": 80.0,
+        "categoryId": "c_debt",
+        "note": ""
+      },
+      {
+        "id": "t203",
+        "type": "expense",
+        "date": "2026-12-17",
+        "amount": 97.21,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "t204",
+        "type": "expense",
+        "date": "2026-12-04",
+        "amount": 84.36,
+        "categoryId": "c_utilities",
+        "note": ""
+      },
+      {
+        "id": "tb",
+        "type": "income",
+        "date": "2026-12-10",
+        "amount": 300,
+        "categoryId": "",
+        "note": "Bonus"
+      }
+    ],
+    "accounts": [
+      {
+        "id": "a1",
+        "name": "Alpha Bank",
+        "kind": "bank",
+        "opening": 2500,
+        "openingDate": "2026-01-01",
+        "limit": null,
+        "color": "navy"
+      },
+      {
+        "id": "a2",
+        "name": "Visa",
+        "kind": "card",
+        "opening": 200,
+        "openingDate": "2026-01-01",
+        "limit": 1000,
+        "color": "wine"
+      },
+      {
+        "id": "a3",
+        "name": "Μετρητά",
+        "kind": "cash",
+        "opening": 150,
+        "openingDate": "2026-01-01",
+        "limit": null,
+        "color": ""
+      }
+    ],
+    "moves": [
+      {
+        "id": "m1",
+        "accountId": "a1",
+        "date": "2026-12-02",
+        "desc": "ΔΕΗ",
+        "credit": 0,
+        "debit": 63.21,
+        "categoryId": "c_utilities",
+        "transferId": null,
+        "created": 1765000000000
+      },
+      {
+        "id": "m2",
+        "accountId": "a1",
+        "date": "2026-12-01",
+        "desc": "Μισθός",
+        "credit": 1800,
+        "debit": 0,
+        "categoryId": null,
+        "transferId": null,
+        "created": 1765000000001
+      },
+      {
+        "id": "m3",
+        "accountId": "a2",
+        "date": "2026-12-05",
+        "desc": "Σούπερ μάρκετ",
+        "credit": 0,
+        "debit": 54.3,
+        "categoryId": null,
+        "transferId": null,
+        "created": 1765000000002
+      }
+    ],
+    "cars": [
+      {
+        "id": "car1",
+        "name": "TALENTO",
+        "startOdo": 1000,
+        "color": "red"
+      },
+      {
+        "id": "car2",
+        "name": "Yaris",
+        "startOdo": 52000,
+        "color": "blue"
+      }
+    ],
+    "fuel": [
+      {
+        "id": "f1",
+        "carId": "car1",
+        "datetime": "2026-10-01T10:30",
+        "odo": 1500,
+        "liters": 40,
+        "price": 1.789,
+        "cost": 71.56,
+        "note": "",
+        "categoryId": null
+      },
+      {
+        "id": "f2",
+        "carId": "car1",
+        "datetime": "2026-11-01T09:00",
+        "odo": 2100,
+        "liters": 42,
+        "price": 1.759,
+        "cost": 73.88,
+        "note": "",
+        "categoryId": null
+      },
+      {
+        "id": "f3",
+        "carId": "car1",
+        "datetime": "2026-12-01T18:15",
+        "odo": 2650,
+        "liters": 36,
+        "price": 1.729,
+        "cost": 62.24,
+        "note": "",
+        "categoryId": null
+      },
+      {
+        "id": "f4",
+        "carId": "car2",
+        "datetime": "2026-12-03T08:00",
+        "odo": 52600,
+        "liters": 30,
+        "price": 1.749,
+        "cost": 52.47,
+        "note": "",
+        "categoryId": null
+      }
+    ],
+    "goals": [
+      {
+        "id": "g1",
+        "name": "Ταμείο έκτακτης ανάγκης",
+        "type": "emergency",
+        "target": 3000,
+        "saved": 1250,
+        "deadline": "2027-06",
+        "history": [
+          {
+            "date": "2026-12-01",
+            "amount": 1250
+          }
+        ]
+      }
+    ],
+    "accountTypes": [
+      {
+        "id": "bank",
+        "name": "",
+        "icon": "🏦",
+        "behavior": "balance",
+        "builtin": true
+      },
+      {
+        "id": "card",
+        "name": "",
+        "icon": "💳",
+        "behavior": "debt",
+        "builtin": true
+      },
+      {
+        "id": "cash",
+        "name": "Μετρητά",
+        "icon": "💶",
+        "behavior": "balance",
+        "builtin": false
+      }
+    ]
+  }
+}
