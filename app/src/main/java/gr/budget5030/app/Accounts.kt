@@ -126,8 +126,8 @@ fun AccountsScreen(app: AppState, onExport: () -> Unit, onImport: () -> Unit) {
     Chips {
         SmallBtn("+ " + app.t("newAccount"), true, { app.open { AccountForm(app, null) } })
         SmallBtn(if (hide) "👁 " + app.t("blurShortOff") else "🙈 " + app.t("blurShort"), filled = hide, onClick = { app.toggleBlur() })
-        SmallBtn("⬇ Excel", onClick = onExport)
-        SmallBtn("⬆ Excel", onClick = onImport)
+        SmallBtn("📤 Excel", onClick = onExport)
+        SmallBtn("📥 Excel", onClick = onImport)
     }
     if (accs.isEmpty()) { CardBox { Empty(app.t("noAccounts")) { SmallBtn("+ " + app.t("newAccount"), true, { app.open { AccountForm(app, null) } }) } }; return }
 
@@ -185,7 +185,7 @@ fun AccountsScreen(app: AppState, onExport: () -> Unit, onImport: () -> Unit) {
             if (aq.isNotEmpty() && !U.searchMatch(aq, listOf(mv.str("desc"), tag, f.date(mv.str("date"))) + (if (mv.num("credit") != 0.0) amountTexts(f, mv.num("credit")) else emptyList()) + (if (mv.num("debit") != 0.0) amountTexts(f, mv.num("debit")) else emptyList()))) return@mapNotNull null
             if (aq.isNotEmpty()) { fN++; fC += mv.num("credit"); fD += mv.num("debit") }
             L(mv, bal, tag, tagBg)
-        }.reversed()
+        }.asReversed()
         if (aq.isNotEmpty()) Hint(app.t("found", mapOf("n" to fN)) + (if (fC != 0.0) " · " + app.t("credit") + " " + f.money(U.round2(fC)) else "") + (if (fD != 0.0) " · " + app.t("debit") + " " + f.money(U.round2(fD)) else ""))
         Row(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
             Muted(app.t("reason"), Modifier.weight(1f), 11)
@@ -226,17 +226,17 @@ fun CarsScreen(app: AppState, onExport: () -> Unit, onImport: () -> Unit) {
     val cars = b.list("cars")
     TopBar(app, app.t("nav_cars"))
     if (cars.isEmpty()) {
-        Chips { SmallBtn("+ " + app.t("newCar"), true, { app.open { CarForm(app, null) } }); SmallBtn("⬇ Excel", onClick = onExport); SmallBtn("⬆ Excel", onClick = onImport) }
+        Chips { SmallBtn("+ " + app.t("newCar"), true, { app.open { CarForm(app, null) } }); SmallBtn("📤 Excel", onClick = onExport); SmallBtn("📥 Excel", onClick = onImport) }
         CardBox { Empty(app.t("noCars")) { SmallBtn("+ " + app.t("newCar"), true, { app.open { CarForm(app, null) } }) } }
         return
     }
     if (app.carId == null) app.carId = b.defaultCarId()
     if (app.carId != "all" && b.carById(app.carId) == null) app.carId = b.defaultCarId()
-    val years = b.list("fuel").map { it.str("datetime").take(4) }.filter { it.isNotEmpty() }.toSortedSet().reversed()
+    val years = b.list("fuel").map { it.str("datetime").take(4) }.filter { it.isNotEmpty() }.distinct().sortedDescending()
     val pf = b.carPeriodFilter(app.carPeriod)
     val shown = if (app.carId == "all") cars else cars.filter { it.str("id") == app.carId }
 
-    Chips { SmallBtn("+ " + app.t("newCar"), onClick = { app.open { CarForm(app, null) } }); SmallBtn("⬇ Excel", onClick = onExport); SmallBtn("⬆ Excel", onClick = onImport) }
+    Chips { SmallBtn("+ " + app.t("newCar"), onClick = { app.open { CarForm(app, null) } }); SmallBtn("📤 Excel", onClick = onExport); SmallBtn("📥 Excel", onClick = onImport) }
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         PickField(app, app.t("car"), listOf(Opt("all", app.t("allCars"))) + cars.map { Opt(it.str("id"), it.str("name")) }, app.carId, { app.carId = it }, Modifier.weight(1f))
         PickField(app, app.t("period"), listOf(Opt("last12", app.t("last12")), Opt("all", app.t("allTime"))) + years.map { Opt(it, it) }, app.carPeriod, { app.carPeriod = it }, Modifier.weight(1f))

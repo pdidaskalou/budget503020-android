@@ -12,6 +12,9 @@ import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.printToString
+import androidx.compose.ui.test.performScrollTo
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -53,7 +56,7 @@ class ScreensTest {
         TestStorage().openOutputFile(String.format("%02d-%s.png", shot, name)).use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
     private fun scroll(name: String, times: Int) {
-        repeat(times) { i -> rule.onNodeWithTag("content").performTouchInput { swipeUp() }; snap("$name-${i + 2}") }
+        repeat(times) { i -> rule.onNodeWithTag("content").performTouchInput { swipeUp(startY = bottom * 0.85f, endY = bottom * 0.25f, durationMillis = 900) }; snap("$name-${i + 2}") }
     }
     private fun nav(k: String) { rule.onNodeWithTag("nav_$k").performClick(); rule.waitForIdle() }
     private fun more(k: String) { nav("more"); rule.onNodeWithTag("more_$k").performClick(); rule.waitForIdle() }
@@ -80,8 +83,10 @@ class ScreensTest {
 
     @Test fun pinLockAndUnlock() {
         ActivityScenario.launch(MainActivity::class.java).use {
-            more("settings")
-            rule.onNodeWithText(t("lockSet")).performClick(); rule.waitForIdle()
+            more("settings"); snap("settings-before-pin")
+            try { rule.onNodeWithText(t("lockSet")).performScrollTo().performClick() }
+            catch (e: Throwable) { TestStorage().openOutputFile("tree.txt").use { it.write(rule.onRoot().printToString(maxDepth = 60).toByteArray()) }; throw e }
+            rule.waitForIdle()
             rule.onNodeWithText(t("pinNew")).performTextInput("2468")
             rule.onNodeWithText(t("pinRepeat")).performTextInput("2468")
             snap("pin-set")

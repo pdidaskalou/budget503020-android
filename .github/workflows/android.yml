@@ -103,7 +103,7 @@ jobs:
         run: |
           D=$(find app/build/outputs/connected_android_test_additional_output -type d -name '*' -path '*connected*' | tail -1)
           mkdir -p /tmp/shots
-          find app/build/outputs/connected_android_test_additional_output -name '*.png' -exec cp {} /tmp/shots/ \; || true
+          find app/build/outputs/connected_android_test_additional_output \( -name '*.png' -o -name '*.txt' \) -exec cp {} /tmp/shots/ \; || true
           find app/build/outputs/androidTest-results -name '*.xml' -exec cp {} /tmp/shots/ \; || true
           ls -la /tmp/shots
           cd /tmp/shots

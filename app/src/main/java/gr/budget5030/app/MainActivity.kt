@@ -180,11 +180,11 @@ fun Main(app: AppState, act: MainActivity) {
                 val items = listOf("dashboard" to "📊", "entries" to "🧾", "accounts" to "🏦", "cars" to "⛽")
                 items.forEach { (k, ic) ->
                     NavigationBarItem(selected = app.view == k, onClick = { app.view = k }, modifier = Modifier.testTag("nav_$k"), icon = { Text(ic, fontSize = 20.sp) },
-                        label = { Text(app.t("nav_$k"), fontSize = 11.sp, maxLines = 1) },
+                        label = { Text(app.t("nav_$k"), fontSize = 10.sp, maxLines = 1, softWrap = false) },
                         colors = NavigationBarItemDefaults.colors(indicatorColor = C.lavSoft, selectedTextColor = C.navy))
                 }
                 NavigationBarItem(selected = app.view !in items.map { it.first }, onClick = { moreOpen = true }, modifier = Modifier.testTag("nav_more"), icon = { Text("☰", fontSize = 20.sp) },
-                    label = { Text(app.t("nav_more"), fontSize = 11.sp, maxLines = 1) }, colors = NavigationBarItemDefaults.colors(indicatorColor = C.lavSoft))
+                    label = { Text(app.t("menu"), fontSize = 10.sp, maxLines = 1, softWrap = false) }, colors = NavigationBarItemDefaults.colors(indicatorColor = C.lavSoft))
             }
         },
         floatingActionButton = {

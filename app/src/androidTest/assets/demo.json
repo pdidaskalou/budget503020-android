@@ -1861,7 +1861,7 @@
         "id": "a2",
         "name": "Visa",
         "kind": "card",
-        "opening": 200,
+        "opening": -200,
         "openingDate": "2026-01-01",
         "limit": 1000,
         "color": "wine"

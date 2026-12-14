@@ -80,8 +80,8 @@ fun SettingsScreen(app: AppState, onExportJson: () -> Unit, onImportJson: () -> 
         CardTitle(app.t("data"))
         Hint(app.t("localData"))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            SmallBtn("⬇ " + app.t("exportJson"), onClick = onExportJson, modifier = Modifier.weight(1f))
-            SmallBtn("⬆ " + app.t("importJson"), onClick = onImportJson, modifier = Modifier.weight(1f))
+            SmallBtn("📤 " + app.t("exportJson"), onClick = onExportJson, modifier = Modifier.weight(1f))
+            SmallBtn("📥 " + app.t("importJson"), onClick = onImportJson, modifier = Modifier.weight(1f))
         }
     }
 
