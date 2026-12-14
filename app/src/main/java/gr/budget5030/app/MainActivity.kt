@@ -336,6 +336,8 @@ fun LockScreen(app: AppState, act: MainActivity) {
             }
         }
         VSpace(14)
-        SmallBtn(app.t("unlock"), true, { if (pin.length >= 4) tryPin(pin) else err = app.t("pinShort") })
+        Box(Modifier.clip(RoundedCornerShape(50)).background(Color.White).clickable { if (pin.length >= 4) tryPin(pin) else err = app.t("pinShort") }.padding(horizontal = 28.dp, vertical = 10.dp)) {
+            Text(app.t("unlock"), color = C.navy, fontWeight = FontWeight.Bold)
+        }
     }
 }
