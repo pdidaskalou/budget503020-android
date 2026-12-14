@@ -126,8 +126,8 @@ fun AccountsScreen(app: AppState, onExport: () -> Unit, onImport: () -> Unit) {
     Chips {
         SmallBtn("+ " + app.t("newAccount"), true, { app.open { AccountForm(app, null) } })
         SmallBtn(if (hide) "👁 " + app.t("blurShortOff") else "🙈 " + app.t("blurShort"), filled = hide, onClick = { app.toggleBlur() })
-        SmallBtn("📤 Excel", onClick = onExport)
-        SmallBtn("📥 Excel", onClick = onImport)
+        SmallBtn("📤 " + app.t("exportXlsx"), onClick = onExport)
+        SmallBtn("📥 " + app.t("importXlsx"), onClick = onImport)
     }
     if (accs.isEmpty()) { CardBox { Empty(app.t("noAccounts")) { SmallBtn("+ " + app.t("newAccount"), true, { app.open { AccountForm(app, null) } }) } }; return }
 
@@ -226,7 +226,7 @@ fun CarsScreen(app: AppState, onExport: () -> Unit, onImport: () -> Unit) {
     val cars = b.list("cars")
     TopBar(app, app.t("nav_cars"))
     if (cars.isEmpty()) {
-        Chips { SmallBtn("+ " + app.t("newCar"), true, { app.open { CarForm(app, null) } }); SmallBtn("📤 Excel", onClick = onExport); SmallBtn("📥 Excel", onClick = onImport) }
+        Chips { SmallBtn("+ " + app.t("newCar"), true, { app.open { CarForm(app, null) } }); SmallBtn("📤 " + app.t("exportXlsx"), onClick = onExport); SmallBtn("📥 " + app.t("importXlsx"), onClick = onImport) }
         CardBox { Empty(app.t("noCars")) { SmallBtn("+ " + app.t("newCar"), true, { app.open { CarForm(app, null) } }) } }
         return
     }
@@ -236,7 +236,7 @@ fun CarsScreen(app: AppState, onExport: () -> Unit, onImport: () -> Unit) {
     val pf = b.carPeriodFilter(app.carPeriod)
     val shown = if (app.carId == "all") cars else cars.filter { it.str("id") == app.carId }
 
-    Chips { SmallBtn("+ " + app.t("newCar"), onClick = { app.open { CarForm(app, null) } }); SmallBtn("📤 Excel", onClick = onExport); SmallBtn("📥 Excel", onClick = onImport) }
+    Chips { SmallBtn("+ " + app.t("newCar"), onClick = { app.open { CarForm(app, null) } }); SmallBtn("📤 " + app.t("exportXlsx"), onClick = onExport); SmallBtn("📥 " + app.t("importXlsx"), onClick = onImport) }
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         PickField(app, app.t("car"), listOf(Opt("all", app.t("allCars"))) + cars.map { Opt(it.str("id"), it.str("name")) }, app.carId, { app.carId = it }, Modifier.weight(1f))
         PickField(app, app.t("period"), listOf(Opt("last12", app.t("last12")), Opt("all", app.t("allTime"))) + years.map { Opt(it, it) }, app.carPeriod, { app.carPeriod = it }, Modifier.weight(1f))

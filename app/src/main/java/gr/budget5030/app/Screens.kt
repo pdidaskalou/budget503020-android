@@ -205,8 +205,8 @@ fun EntriesScreen(app: AppState, onExport: () -> Unit, onImport: () -> Unit) {
             SmallBtn(when (k) { "all" -> app.t("all"); "inc" -> app.t("income"); else -> app.t("b_$k") }, filled = flt == k, onClick = { app.entryFilter = k })
         }
         SmallBtn("🔍", filled = app.searchEntries || q.isNotEmpty(), onClick = { if (app.searchEntries || q.isNotEmpty()) { app.searchEntries = false; app.qEntries = "" } else app.searchEntries = true })
-        SmallBtn("📤 Excel", onClick = onExport)
-        SmallBtn("📥 Excel", onClick = onImport)
+        SmallBtn("📤 " + app.t("exportXlsx"), onClick = onExport)
+        SmallBtn("📥 " + app.t("importXlsx"), onClick = onImport)
     }
     if (app.searchEntries || q.isNotEmpty()) SearchBox(app, app.qEntries, app.t("searchEntriesPh"), { app.qEntries = it }, { app.searchEntries = false; app.qEntries = "" })
     if (q.isNotEmpty()) {
