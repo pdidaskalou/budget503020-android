@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="gr.budget5030.app.ScreensTest" tests="2" failures="0" errors="0" skipped="0" time="78.892" timestamp="2026-12-14T14:56:07" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="pinLockAndUnlock" classname="gr.budget5030.app.ScreensTest" time="33.761" />
+  <testcase name="walkAllScreens" classname="gr.budget5030.app.ScreensTest" time="40.017" />
+</testsuite>
